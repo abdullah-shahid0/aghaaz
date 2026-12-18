@@ -224,7 +224,7 @@ export function Cta() {
             <motion.div className="ring" animate={{ scale: [1, 1.15, 1] }} transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }} />
             <div><h2>Your idea deserves a real beginning.</h2><p style={{ margin: '16px 0 24px', fontWeight: 700 }}>Book a free 30‑minute video consultation. Honest advice, no obligation.</p>
               <Magnetic><button className="btn d" onClick={() => go('book')}>Book my free call <ArrowRight /></button></Magnetic></div>
-            <div className="side"><span>hello@aghaaz.pk (sample address)</span><span>Video calls across Pakistan</span><span>Mon to Sat, 10 am to 6 pm</span></div>
+            <div className="side"><span>aghaaz.launch@gmail.com</span><span>Video calls across the world</span><span>Mon to Sat, 10 am to 6 pm</span></div>
           </div>
         </Reveal>
       </div>
